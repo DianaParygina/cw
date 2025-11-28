@@ -1,0 +1,1117 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Страница — 1" id="c0vY57r11wdWDZm8gJwG">
+    <mxGraphModel dx="1705" dy="387" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1QxfookYRvR1s-0oX1as-1" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;1.&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Интересуетесь ли вы компьютерами и технологиями?&lt;/span&gt;&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="290" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-2" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-1" target="1QxfookYRvR1s-0oX1as-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="290" as="sourcePoint" />
+            <mxPoint x="160" y="90" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-156" y="40" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-3" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;2. Нравится ли вам программировать?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-216" y="80" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-4" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="200" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-5" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;13. Интересуетесь ли вы наукой и исследованиями?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2177" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-1" target="1QxfookYRvR1s-0oX1as-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="50" as="sourcePoint" />
+            <mxPoint x="490" y="220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2257" y="40" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-7" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="420" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-8" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;3. Хотите создавать приложения или сайты?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-626" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-9" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-3" target="1QxfookYRvR1s-0oX1as-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="130" as="sourcePoint" />
+            <mxPoint x="-20" y="180" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-566" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-10" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;4. Интересует ли вас работа с данными?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="373.5" y="175" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-3" target="1QxfookYRvR1s-0oX1as-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="110" as="sourcePoint" />
+            <mxPoint x="380" y="160" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="434" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-13" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-316" y="90" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-14" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="193" y="95" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-15" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Программист / Веб-разработчик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-760" y="245" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-17" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-8" target="1QxfookYRvR1s-0oX1as-15" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-616" y="210" as="sourcePoint" />
+            <mxPoint x="-746" y="250" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-700" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-18" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-716" y="180" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-23" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Разработчик игр / Мобильный разработчик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-490" y="250" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="1QxfookYRvR1s-0oX1as-29" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-8" target="1QxfookYRvR1s-0oX1as-23" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-486" y="190" as="sourcePoint" />
+            <mxPoint x="-406" y="250" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-420" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-1" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-5" target="tNJC_stSbRahdPtE-no7-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2400" y="80" as="sourcePoint" />
+            <mxPoint x="2540" y="160" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3770" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-2" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-5" target="tNJC_stSbRahdPtE-no7-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2170" y="110" as="sourcePoint" />
+            <mxPoint x="2043" y="160" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2043" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-3" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2080" y="80" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-4" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2370" y="80" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-5" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;14. Хотите работать с живыми организмами?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1973" y="150" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-6" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;25. Привлекают ли вас творческие профессии?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3700" y="165" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-5" target="tNJC_stSbRahdPtE-no7-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1973" y="180" as="sourcePoint" />
+            <mxPoint x="1883" y="210" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1863" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-8" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;15. Интересует ли вас медицина и помощь людям?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1793" y="220" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-9" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1883" y="150" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-5" target="tNJC_stSbRahdPtE-no7-11" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2120" y="180" as="sourcePoint" />
+            <mxPoint x="2210" y="220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2350" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-11" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;16. Интересует ли вас химия?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2280" y="220" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-12" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2123" y="150" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-13" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-6" target="tNJC_stSbRahdPtE-no7-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3490" y="195" as="sourcePoint" />
+            <mxPoint x="3380" y="235" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3360" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-14" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;26. Нравится ли вам рисовать или работать с графикой?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3290" y="235" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-15" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3610" y="165" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-16" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-6" target="tNJC_stSbRahdPtE-no7-18" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3850" y="165" as="sourcePoint" />
+            <mxPoint x="3950" y="215" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3930" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-17" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3860" y="165" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tNJC_stSbRahdPtE-no7-18" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;37. Интересуетесь ли вы общением с людьми?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3860" y="235" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-3" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-10" target="OBPy-3TepZ2LGhXuwnCm-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="358.5" y="265" as="sourcePoint" />
+            <mxPoint x="268.5" y="305" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="149.5" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-4" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="278.5" y="175" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-5" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="1QxfookYRvR1s-0oX1as-10" target="OBPy-3TepZ2LGhXuwnCm-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="498.5" y="265" as="sourcePoint" />
+            <mxPoint x="598.5" y="305" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="808.5" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-6" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="533.5" y="175" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-7" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;5. Хотите анализировать большие данные?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="79" y="240" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-8" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;6. Интересует ли вас безопасность в интернете?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="738.5" y="245" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-12" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-7" target="OBPy-3TepZ2LGhXuwnCm-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="214" y="330" as="sourcePoint" />
+            <mxPoint x="324" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="324" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-13" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="259" y="240" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-14" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;BI-аналитик / Статистик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="253" y="305" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-16" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-7" target="OBPy-3TepZ2LGhXuwnCm-18" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="79" y="270" as="sourcePoint" />
+            <mxPoint x="-26" y="370" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-26" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-17" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-16" y="240" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-18" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Data Scientist / Аналитик данных&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-96" y="305" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-21" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-8" target="OBPy-3TepZ2LGhXuwnCm-23" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="898.5" y="290" as="sourcePoint" />
+            <mxPoint x="983.5" y="375" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="983.5" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-22" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="918.5" y="245" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-23" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;7. Хотите настраивать сети и серверы?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="912.5" y="310" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-24" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-8" target="OBPy-3TepZ2LGhXuwnCm-26" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="738.5" y="320" as="sourcePoint" />
+            <mxPoint x="633.5" y="375" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="633.5" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-25" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="643.5" y="245" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-26" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Специалист по кибербезопасности&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="563.5" y="310" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-27" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-8" target="OBPy-3TepZ2LGhXuwnCm-28" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1793" y="250" as="sourcePoint" />
+            <mxPoint x="1703" y="280" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1683" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-28" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Врач / Медсестра / Фармацевт&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1613" y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-29" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1703" y="220" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-30" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-8" target="OBPy-3TepZ2LGhXuwnCm-31" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1933" y="250" as="sourcePoint" />
+            <mxPoint x="2023" y="290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2023" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-31" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Биолог / Зоолог / Ветеринар&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1953" y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-32" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1943" y="220" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-33" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-11" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2420" y="250" as="sourcePoint" />
+            <mxPoint x="2500" y="290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2500" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-35" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2430" y="220" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-36" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-11" target="OBPy-3TepZ2LGhXuwnCm-37" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2280" y="250" as="sourcePoint" />
+            <mxPoint x="2190" y="280" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2210" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-37" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Химик / Технолог / Лаборант&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2140" y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-38" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2190" y="220" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-39" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-14" target="OBPy-3TepZ2LGhXuwnCm-40" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3200" y="265" as="sourcePoint" />
+            <mxPoint x="3110" y="295" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3090" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-40" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;27. Хотите создавать дизайн для сайтов и приложений?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3021" y="300" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-41" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3190" y="230" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-42" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-14" target="OBPy-3TepZ2LGhXuwnCm-43" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3430" y="265" as="sourcePoint" />
+            <mxPoint x="3520" y="305" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3520" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-43" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;28. Интересует ли вас фотография?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3450" y="305" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-44" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3440" y="235" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-45" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-18" target="OBPy-3TepZ2LGhXuwnCm-46" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4000" y="265" as="sourcePoint" />
+            <mxPoint x="4090" y="305" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4090" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-46" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;23. Интересует ли вас музыка или танцы?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4020" y="305" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-47" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4010" y="235" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-48" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="tNJC_stSbRahdPtE-no7-18" target="OBPy-3TepZ2LGhXuwnCm-49" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3860" y="265" as="sourcePoint" />
+            <mxPoint x="3680" y="295" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3770" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-49" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Актёр / Режиссёр / Кинопродюсер&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3700" y="305" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-50" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3760" y="230" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-64" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-23" target="OBPy-3TepZ2LGhXuwnCm-66" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1052.5" y="340" as="sourcePoint" />
+            <mxPoint x="1157.5" y="440" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1157.5" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-65" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1092.5" y="310" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-66" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;8. Интересует ли вас искусственный интеллект?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1086.5" y="375" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-67" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-23" target="OBPy-3TepZ2LGhXuwnCm-69" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="912.5" y="340" as="sourcePoint" />
+            <mxPoint x="807.5" y="440" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="807.5" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-68" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="817.5" y="310" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-69" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Системный администратор / DevOps&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="737.5" y="375" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-76" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="moamCl3oHN6vpbswR7cn-34" target="OBPy-3TepZ2LGhXuwnCm-77" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2570" y="320" as="sourcePoint" />
+            <mxPoint x="2670" y="360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2630" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-77" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;18. Интересует ли вас физика?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2560" y="360" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-78" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2590" y="290" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-79" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" target="OBPy-3TepZ2LGhXuwnCm-80" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2430" y="320" as="sourcePoint" />
+            <mxPoint x="2350" y="350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2370" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-80" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Эколог / Географ / Океанолог&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2300" y="360" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-81" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2350" y="290" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-82" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-43" target="OBPy-3TepZ2LGhXuwnCm-83" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3590" y="335" as="sourcePoint" />
+            <mxPoint x="3680" y="375" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3680" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-83" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;29. Хотите работать с 3D-моделями?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3610" y="375" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-84" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3600" y="305" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-85" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-43" target="OBPy-3TepZ2LGhXuwnCm-86" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3450" y="335" as="sourcePoint" />
+            <mxPoint x="3270" y="365" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3378" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-86" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Фотограф / Видеограф&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3308" y="375" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-87" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3371" y="300" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-88" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-46" target="OBPy-3TepZ2LGhXuwnCm-89" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4160" y="335" as="sourcePoint" />
+            <mxPoint x="4250" y="375" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4240" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-89" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;31. Хотите ли вы работать в сфере спорта?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4170" y="375" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-90" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4170" y="305" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-91" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-46" target="OBPy-3TepZ2LGhXuwnCm-92" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4020" y="335" as="sourcePoint" />
+            <mxPoint x="3840" y="365" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3930" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-92" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Музыкант / Хореограф&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3860" y="375" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-93" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3920" y="300" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-112" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-66" target="OBPy-3TepZ2LGhXuwnCm-114" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1226.5" y="405" as="sourcePoint" />
+            <mxPoint x="1331.5" y="505" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1296.5" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-113" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1266.5" y="375" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-114" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;9. Хотите работать с роботами?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1226.5" y="445" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-115" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-66" target="OBPy-3TepZ2LGhXuwnCm-117" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1086.5" y="405" as="sourcePoint" />
+            <mxPoint x="981.5" y="505" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1016.5" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-116" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="991.5" y="375" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-117" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;ML-инженер / Специалист по ИИ&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="946.5" y="445" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-124" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-77" target="OBPy-3TepZ2LGhXuwnCm-125" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2740" y="390" as="sourcePoint" />
+            <mxPoint x="2830" y="430" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2770" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-125" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;19. Хотите работать в лаборатории?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2700" y="430" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-126" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2710" y="360" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-127" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-77" target="OBPy-3TepZ2LGhXuwnCm-128" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2600" y="390" as="sourcePoint" />
+            <mxPoint x="2510" y="420" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2490" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-128" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Физик / Инженер-физик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2420" y="430" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-129" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2500" y="355" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-130" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-83" target="OBPy-3TepZ2LGhXuwnCm-131" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3750" y="405" as="sourcePoint" />
+            <mxPoint x="3840" y="445" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3820" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-131" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;30. Интересует ли вас мода?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3750" y="445" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-132" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3760" y="375" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-133" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-83" target="OBPy-3TepZ2LGhXuwnCm-134" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3612" y="405" as="sourcePoint" />
+            <mxPoint x="3432" y="435" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3540" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-134" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;3D-художник / Аниматор&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3470" y="445" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-135" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3530" y="370" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-136" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-89" target="OBPy-3TepZ2LGhXuwnCm-137" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4310" y="405" as="sourcePoint" />
+            <mxPoint x="4400" y="445" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4380" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-137" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;39. Интересует ли вас работа с животными?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4310" y="445" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-138" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4320" y="375" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-139" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-89" target="OBPy-3TepZ2LGhXuwnCm-140" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4170" y="405" as="sourcePoint" />
+            <mxPoint x="3990" y="435" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4100" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-140" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Тренер / Спортивный менеджер&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4030" y="445" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-141" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4100" y="375" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-160" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-114" target="OBPy-3TepZ2LGhXuwnCm-162" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1366.5" y="475" as="sourcePoint" />
+            <mxPoint x="1471.5" y="575" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1436.5" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-161" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1406.5" y="445" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-162" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;10. Интересует ли вас разработка игр?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1366.5" y="515" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-163" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-114" target="OBPy-3TepZ2LGhXuwnCm-165" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1226.5" y="475" as="sourcePoint" />
+            <mxPoint x="1121.5" y="575" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1156.5" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-164" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1131.5" y="445" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-165" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Робототехник&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1086.5" y="515" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-172" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-125" target="OBPy-3TepZ2LGhXuwnCm-173" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2880" y="460" as="sourcePoint" />
+            <mxPoint x="2970" y="500" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2910" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-173" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;20. Интересует ли вас генетика?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2840" y="497.5" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-174" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2835" y="430" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-175" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-125" target="OBPy-3TepZ2LGhXuwnCm-176" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2740" y="460" as="sourcePoint" />
+            <mxPoint x="2650" y="490" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2630" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-176" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Лаборант / Научный сотрудник&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2560" y="500" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-177" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2650" y="430" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-178" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-131" target="OBPy-3TepZ2LGhXuwnCm-179" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3890" y="475" as="sourcePoint" />
+            <mxPoint x="3980" y="515" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3960" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-179" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;31. Нравится ли вам музыка?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3890" y="515" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-180" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3900" y="445" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-181" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-131" target="OBPy-3TepZ2LGhXuwnCm-182" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3750" y="475" as="sourcePoint" />
+            <mxPoint x="3572" y="505" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3680" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-182" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Дизайнер одежды / Стилист&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3610" y="515" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-183" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3670" y="440" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-184" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-137" target="OBPy-3TepZ2LGhXuwnCm-185" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4450" y="475" as="sourcePoint" />
+            <mxPoint x="4540" y="515" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4520" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-185" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;47. Хотите ли вы попробовать что-то новое?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4450" y="515" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-186" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4460" y="445" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-187" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-137" target="OBPy-3TepZ2LGhXuwnCm-188" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4310" y="475" as="sourcePoint" />
+            <mxPoint x="4130" y="505" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4240" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-188" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Кинолог / Тренер животных&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4170" y="515" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-189" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4240" y="445" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-209" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-162" target="OBPy-3TepZ2LGhXuwnCm-210" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1508" y="540" as="sourcePoint" />
+            <mxPoint x="1612" y="640" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1578.5" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-210" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;11. Хотите создавать VR/AR-приложения?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1508" y="580" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-211" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-162" target="OBPy-3TepZ2LGhXuwnCm-212" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1368" y="540" as="sourcePoint" />
+            <mxPoint x="1262" y="640" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1288.5" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-212" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Гейм-дизайнер / Unity-разработчик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1218.5" y="580" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-213" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-210" target="OBPy-3TepZ2LGhXuwnCm-215" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1648" y="610" as="sourcePoint" />
+            <mxPoint x="1752" y="710" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1718" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-214" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1668" y="580" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-215" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;12. Нравится ли вам тестировать программы?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1648" y="650" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-216" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-210" target="OBPy-3TepZ2LGhXuwnCm-218" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1508" y="610" as="sourcePoint" />
+            <mxPoint x="1403" y="710" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1438" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-217" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1413" y="580" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-218" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;VR/AR-разработчик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1368" y="650" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-246" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-173" target="OBPy-3TepZ2LGhXuwnCm-247" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3130" y="530" as="sourcePoint" />
+            <mxPoint x="3220" y="570" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3050" y="527" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-247" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;21. Хотите изучать космос?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2980" y="570" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-248" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2980" y="497.5" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-249" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-173" target="OBPy-3TepZ2LGhXuwnCm-250" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2880" y="530" as="sourcePoint" />
+            <mxPoint x="2790" y="560" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2770" y="527" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-250" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Генетик / Биотехнолог&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2700" y="570" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-251" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2750" y="500" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-253" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-179" target="OBPy-3TepZ2LGhXuwnCm-254" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4030" y="542.5" as="sourcePoint" />
+            <mxPoint x="4120" y="582.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4100" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-254" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;32. Хотите работать в кино или театре?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4030" y="582.5" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-255" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4040" y="512.5" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-256" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-179" target="OBPy-3TepZ2LGhXuwnCm-257" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3890" y="542.5" as="sourcePoint" />
+            <mxPoint x="3712" y="572.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3820" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-257" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Музыкант / Звукорежиссёр&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3750" y="582.5" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-258" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3810" y="507.5" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-260" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-185" target="OBPy-3TepZ2LGhXuwnCm-261" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4590" y="545" as="sourcePoint" />
+            <mxPoint x="4680" y="585" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4660" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-261" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Пересмотрите свои интересы и начните заново&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4590" y="585" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-262" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4600" y="515" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-263" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-185" target="OBPy-3TepZ2LGhXuwnCm-264" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4450" y="545" as="sourcePoint" />
+            <mxPoint x="4270" y="575" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4380" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-264" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Пройдите курсы по разным направлениям&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4310" y="585" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-265" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4380" y="515" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-274" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-247" target="OBPy-3TepZ2LGhXuwnCm-275" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3161" y="600" as="sourcePoint" />
+            <mxPoint x="3251" y="640" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3231" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-275" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;22. Интересует ли вас психология?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3161" y="640" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-276" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3171" y="570" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-277" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-247" target="OBPy-3TepZ2LGhXuwnCm-278" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3020" y="600" as="sourcePoint" />
+            <mxPoint x="2930" y="630" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2910" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-278" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Астроном / Астрофизик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2840" y="640" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-279" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2900" y="570" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-281" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-254" target="OBPy-3TepZ2LGhXuwnCm-282" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4170" y="612.5" as="sourcePoint" />
+            <mxPoint x="4260" y="650" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4240" y="612.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-282" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;33. Интересует ли вас анимация?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="4170" y="650" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-283" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="4180" y="580" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-284" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-254" target="OBPy-3TepZ2LGhXuwnCm-285" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="4030" y="612.5" as="sourcePoint" />
+            <mxPoint x="3852" y="640" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3960" y="612.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-285" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Режиссёр / Актёр / Сценарист&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3890" y="650" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-286" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3950" y="575" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-309" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-215" target="OBPy-3TepZ2LGhXuwnCm-311" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1788" y="680" as="sourcePoint" />
+            <mxPoint x="1892" y="780" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1858" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-310" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1808" y="650" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-311" value="&lt;b&gt;&lt;/b&gt;&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Техподдержка / IT-специалист общего профиля&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1788" y="720" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-312" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-215" target="OBPy-3TepZ2LGhXuwnCm-314" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1648" y="680" as="sourcePoint" />
+            <mxPoint x="1543" y="780" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1578" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-313" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1553" y="650" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OBPy-3TepZ2LGhXuwnCm-314" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;QA-инженер / Тестировщик&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1508" y="720" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-1" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-490" y="180" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-3" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-275" target="moamCl3oHN6vpbswR7cn-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3301" y="670" as="sourcePoint" />
+            <mxPoint x="3391" y="710" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3371" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-4" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;23. Хотите работать с детьми?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3301" y="710" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-5" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3311" y="640" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-275" target="moamCl3oHN6vpbswR7cn-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3161" y="670" as="sourcePoint" />
+            <mxPoint x="3071" y="700" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3091" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-7" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Психолог / Психотерапевт&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3021" y="710" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-8" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3111" y="640" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-9" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="moamCl3oHN6vpbswR7cn-4" target="moamCl3oHN6vpbswR7cn-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3441" y="740" as="sourcePoint" />
+            <mxPoint x="3531" y="780" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3511" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-10" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;24. Интересует ли вас нейронаука?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3441" y="780" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-11" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3451" y="710" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="moamCl3oHN6vpbswR7cn-4" target="moamCl3oHN6vpbswR7cn-13" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3301" y="740" as="sourcePoint" />
+            <mxPoint x="3211" y="770" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3231" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-13" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Педагог-психолог / Логопед&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3161" y="780" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-14" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3251" y="710" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-16" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="moamCl3oHN6vpbswR7cn-10" target="moamCl3oHN6vpbswR7cn-17" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3581" y="810" as="sourcePoint" />
+            <mxPoint x="3671" y="850" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3651" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-17" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Исследователь / Научный журналист&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3581" y="850" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-18" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3591" y="780" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-19" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="moamCl3oHN6vpbswR7cn-10" target="moamCl3oHN6vpbswR7cn-20" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3441" y="810" as="sourcePoint" />
+            <mxPoint x="3351" y="840" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3371" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-20" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Нейробиолог / Нейропсихолог&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3301" y="850" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-21" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3391" y="780" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-24" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-40" target="moamCl3oHN6vpbswR7cn-25" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3130" y="335" as="sourcePoint" />
+            <mxPoint x="2950" y="365" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2950" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-25" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;UI/UX-дизайнер&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2880" y="365" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-26" value="Да" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2940" y="290" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-27" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="OBPy-3TepZ2LGhXuwnCm-40" target="moamCl3oHN6vpbswR7cn-28" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="3270" y="335" as="sourcePoint" />
+            <mxPoint x="3360" y="375" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3230" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-28" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;Графический дизайнер / Иллюстратор&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="3161" y="375" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-29" value="Нет" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="3161" y="300" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="moamCl3oHN6vpbswR7cn-34" value="&lt;p style=&quot;white-space-collapse: preserve;&quot; dir=&quot;auto&quot;&gt;17. Хотите изучать природу и окружающую среду?&lt;/p&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="2420" y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

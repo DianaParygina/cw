@@ -1,0 +1,4 @@
+django
+djangorestframework
+flask
+flask_cors
